@@ -1,7 +1,7 @@
 {
   "name": "sudoku-game",
   "version": "1.0.0",
-  "homepage": "https://YOUR_USERNAME.github.io/YOUR_REPO_NAME",
+  "homepage": "https://sudoku-frontend-opee.onrender.com",
   "private": true,
   "dependencies": {
     "react": "^18.2.0",
